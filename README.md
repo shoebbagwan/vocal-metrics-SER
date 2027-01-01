@@ -33,7 +33,7 @@ Unlike traditional Natural Language Processing (NLP) models that rely on transcr
 ## 🧠 Deep Dive: How the AI Works
 
 ### 1. Digital Signal Processing (DSP) via Librosa
-Human voices are incredibly complex 1D waveforms. Before feeding audio into the Neural Network, the backend strips the file of noise and standardizes it to a `22,050 Hz` sample rate. 
+Human voices are incredibly complex 1D waveforms. Before feeding audio into the Neural Network the backend strips the file of noise and standardizes it to a `22,050 Hz` sample rate. 
 
 We utilize **Librosa** to extract two core matrices:
 - **Mel-Frequency Cepstral Coefficients (MFCCs):** A 40-bin representation of the short-term power spectrum of the voice based on a linear cosine transform of a log power spectrum. It perfectly maps to how the human ear perceives frequency.
