@@ -134,7 +134,7 @@ The application is now accessible at **`http://localhost:5173`**! 🎉
 1. Visit `http://localhost:5173` in your browser.
 2. Provide a `.wav` file containing recorded speech. *(A subset of the RAVDESS dataset is ideal).*
 3. The UI will instantly communicate with `localhost:8000/predict`.
-4. Our state-of-the-art CNN will analyze the frequency coefficients and display the resulting emotion!
+4. Our state-of-the-art CNN will analyze the frequency coefficients and display the resulting emotion.
 
 <br>
 
