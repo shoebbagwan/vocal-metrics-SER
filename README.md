@@ -40,7 +40,7 @@ We utilize **Librosa** to extract two core matrices:
 - **Mel Spectrograms:** A visual representation of the spectrum of acoustic frequencies as they vary over time.
 
 ### 2. PyTorch 1D CNN Architecture
-Instead of using Recurrent Neural Networks (RNNs) which are computationally heavy, we feed our 2-Dimensional extracted audio features (Batch Size × Feature Channels × Time Steps) directly into a **1D Convolutional Neural Network (CNN)**.
+Instead of using Recurrent Neural Networks (RNNs) which are computationally heavy we feed our 2-Dimensional extracted audio features (Batch Size × Feature Channels × Time Steps) directly into a **1D Convolutional Neural Network (CNN)**.
 
 The CNN uses multiple `Conv1d` layers separated by `BatchNorm1d` (to stabilize learning) and `ReLU` activation functions. By sliding 1D filters across the audio's time axis, the AI easily learns the "visual" shapes of acoustic energy—for example, the sharp, chaotic frequency spikes of *Anger* versus the flat, low-energy pitch tracks of *Sadness*.
 
